@@ -1,0 +1,214 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    background-image: url(image/background.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+/* Logo */
+.logo {
+    font-size: 32px;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Navbar */
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: rgb(209, 235, 167);
+    text-decoration: underline;
+}
+
+/* Search + Menu */
+.search {
+    font-size: 22px;
+    color: aqua;
+    cursor: pointer;
+}
+
+.search i {
+    margin-left: 15px;
+}
+
+/* Hero Section */
+.heading {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 40px;
+}
+
+/* Left Content */
+.left p:first-child {
+    color: white;
+    font-size: 26px;
+    font-style: italic;
+}
+
+.left h1 {
+    font-size: 70px;
+    color: white;
+}
+
+.left p:nth-child(3) {
+    color: rgb(111, 231, 231);
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.left button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.left button:hover {
+    background: white;
+    color: black;
+}
+
+/* Right Image */
+.right {
+    width: 400px;
+    height: 400px;
+    background-image: url(image/food1.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: relative;
+    transition: 0.5s;
+}
+
+.right::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+}
+
+/* Social Media */
+.socialMedia {
+    position: absolute;
+    right: 10px;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+}
+
+.socialMedia i {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socialMedia i:hover {
+    color: rgb(209, 235, 167);
+}
+
+/* Bottom Menu */
+.bottom {
+    margin-top: 30px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Food Items */
+#food1, #food2 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-size: cover;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#food1 {
+    background-image: url(image/food1.png);
+}
+
+#food2 {
+    background-image: url(image/food2.png);
+}
+
+#food1:hover, #food2:hover {
+    transform: scale(1.1);
+}
+
+/* ========================= */
+/* 📱 Responsive Design */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .right {
+        width: 250px;
+        height: 250px;
+        margin-top: 20px;
+    }
+
+    .right::before {
+        width: 270px;
+        height: 270px;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        background: black;
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 200px;
+        padding: 20px;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+}
